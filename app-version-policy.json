@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "expiresAt": "2026-12-07T03:36:34.900Z",
+  "expiresAt": "2026-12-07T04:52:35.390Z",
   "ios": { "enabled": true, "minimumVersion": "2.0.6" },
   "android": { "enabled": true, "minimumVersion": "2.0.6" }
 }
