@@ -4,4 +4,4 @@
 :HL["/_next/static/css/1455d8f44efc466b.css","style"]
 :HL["/_next/static/css/b3e8cac6a421eea1.css","style"]
 :HL["/_next/static/css/1549f1721d6c8ebc.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"products","param":null,"prefetchHints":4192,"slots":{"children":{"name":"id","param":{"type":"d","key":"a1a4a30a-186a-47b2-b49d-5e82958c6597","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"kUTBEtWGOo3hjqLbfduV8"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"products","param":null,"prefetchHints":4192,"slots":{"children":{"name":"id","param":{"type":"d","key":"a1a4a30a-186a-47b2-b49d-5e82958c6597","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"sfJooH3E7jrv3yoaBDEnp"}
