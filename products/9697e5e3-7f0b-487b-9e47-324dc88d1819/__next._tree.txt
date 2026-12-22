@@ -1,6 +1,6 @@
 :HL["/_next/static/chunks/3crohuwcrkglf.css","style"]
-:HL["/_next/static/chunks/2bpip6w26p90s.css","style"]
+:HL["/_next/static/chunks/2ysps7gpkfjec.css","style"]
 :HL["/_next/static/chunks/18ls1r22juxe7.css","style"]
 :HL["/_next/static/chunks/160-l89n8gwg9.css","style"]
 :HC["/",""]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"products","param":null,"prefetchHints":4192,"slots":{"children":{"name":"id","param":{"type":"d","key":"9697e5e3-7f0b-487b-9e47-324dc88d1819","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"s-xJ1ddvOfBl1hHESPdsw"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"products","param":null,"prefetchHints":4192,"slots":{"children":{"name":"id","param":{"type":"d","key":"9697e5e3-7f0b-487b-9e47-324dc88d1819","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"0hWs0sYNOV51GTEe2OKDH"}
