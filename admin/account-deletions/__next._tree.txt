@@ -6,6 +6,6 @@
 :HL["/_next/static/chunks/36i5nfeeuaky6.css","style"]
 :HC["/",""]
 :HL["/_next/static/chunks/1sftguc4-cy1z.css","style"]
-:HL["/_next/static/chunks/2waubwjhjngy3.css","style"]
+:HL["/_next/static/chunks/3n77ezb7b53cy.css","style"]
 :HL["/_next/static/chunks/2eh45s861x0v4.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"admin","param":null,"prefetchHints":4192,"slots":{"children":{"name":"path","param":{"type":"c","key":"account-deletions","siblings":["badges","pose"]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"58oGGmi6a7G69gSMdHB_X"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"admin","param":null,"prefetchHints":4192,"slots":{"children":{"name":"path","param":{"type":"c","key":"account-deletions","siblings":["badges","pose"]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"JpA4MFe0Wfmql5PaIpVol"}
