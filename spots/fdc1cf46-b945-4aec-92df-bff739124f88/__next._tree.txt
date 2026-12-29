@@ -10,4 +10,4 @@
 :HL["/_next/static/css/1abc80b25436c7a3.css","style"]
 :HL["/_next/static/css/fc8b6f577cdc8bbc.css","style"]
 :HL["/_next/static/css/5e805cd66e24786b.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"spots","param":null,"prefetchHints":4192,"slots":{"children":{"name":"id","param":{"type":"d","key":"fdc1cf46-b945-4aec-92df-bff739124f88","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"44m-hwJmXEpE7o6mdIzVo"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"spots","param":null,"prefetchHints":4192,"slots":{"children":{"name":"id","param":{"type":"d","key":"fdc1cf46-b945-4aec-92df-bff739124f88","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"2OlkxKt_KCQQetyUES-Aj"}
