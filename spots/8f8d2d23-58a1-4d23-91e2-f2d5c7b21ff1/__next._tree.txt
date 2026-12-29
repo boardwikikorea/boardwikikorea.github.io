@@ -8,5 +8,5 @@
 :HL["/_next/static/chunks/2ftcjvali7f4t.css","style"]
 :HL["/_next/static/chunks/2d92wam7f68--.css","style"]
 :HL["/_next/static/chunks/44u36jxmxc2--.css","style"]
-:HL["/_next/static/chunks/2hwxubva9zfxg.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"spots","param":null,"prefetchHints":4192,"slots":{"children":{"name":"id","param":{"type":"d","key":"8f8d2d23-58a1-4d23-91e2-f2d5c7b21ff1","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"-Bt2MPvcuue3RLn831Wug"}
+:HL["/_next/static/chunks/0ew45jcuzioru.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"spots","param":null,"prefetchHints":4192,"slots":{"children":{"name":"id","param":{"type":"d","key":"8f8d2d23-58a1-4d23-91e2-f2d5c7b21ff1","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"6Qo8hSISpOcMJg73LINcp"}
